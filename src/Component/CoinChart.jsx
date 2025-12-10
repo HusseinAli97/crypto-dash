@@ -1,6 +1,7 @@
 import {
     CategoryScale,
     Chart as ChartJs,
+    Filler,
     Legend,
     LinearScale,
     LineElement,
@@ -18,7 +19,8 @@ ChartJs.register(
     LineElement,
     Tooltip,
     Legend,
-    TimeScale
+    TimeScale,
+    Filler
 );
 
 const API_URL = import.meta.env.VITE_COIN_API_URL;
@@ -51,7 +53,7 @@ const CoinChart = ({ coinId }) => {
                         backgroundColor: "rgba(0, 123, 255, 0.1)",
                         pointRadius: 0,
                         tension: 0.3,
-                        pointHoverRadius: 6, 
+                        pointHoverRadius: 6,
                         pointHitRadius: 12,
                     },
                 ],

@@ -4,7 +4,7 @@ import NaveBar from "./Component/Nav";
 import AboutPage from "./Pages/about";
 import CoinDetailsPage from "./Pages/coin-details";
 import HomePage from "./Pages/home";
-import NotFoundPage from "./Pages/notfound";
+import NotFoundPage from "./Pages/not-found";
 const API_URL = import.meta.env.VITE_API_URL;
 
 const App = () => {
